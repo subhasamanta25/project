@@ -1,0 +1,56 @@
+app:
+  name: my-app
+  version: 1.0
+  replicas: 3
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: subha250504
+  database: postgres
+
+server:
+  host: 0.0.0.0
+  port: 8080
+
+api:
+  host: 0.0.0.0
+  port: 8081
+
+redis:
+  host: 0.0.0.0
+  port: 6379
+
+kafka:
+  host: 0.0.0.0
+  port: 9092
+
+elasticsearch:
+  host: 0.0.0.0
+  port: 9200
+  
+kibana:
+  host: 0.0.0.0
+  port: 5601
+
+prometheus:
+  host: 0.0.0.0
+  port: 9090
+
+grafana:
+  host: 0.0.0.0
+  port: 3000
+
+zipkin:
+  host: 0.0.0.0
+  port: 9411
+
+jaeger:
+  host: 0.0.0.0
+  port: 5775
+
+otel:
+  host: 0.0.0.0
+  port: 4317
+

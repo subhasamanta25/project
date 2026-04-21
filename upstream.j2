@@ -1,0 +1,7 @@
+{% for role, servers in groups.items() %}
+upstream {{ role }}_backend {
+{% for s in servers %}
+    server {{ s.ip }}:80;  # {{ s.name }}
+{% endfor %}
+}
+{% endfor %}

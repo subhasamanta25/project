@@ -1,0 +1,14 @@
+from unittest.mock import patch
+import psutil
+
+
+@patch("psutil.disk_usage")
+def test_disk_usage_mock(mock_disk):
+    mock_disk.return_value.total = 100
+    mock_disk.return_value.used = 50
+    mock_disk.return_value.free = 50
+
+    usage = psutil.disk_usage("/")
+
+    assert usage.used == 50
+    assert usage.total == 100

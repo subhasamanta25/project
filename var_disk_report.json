@@ -1,0 +1,50 @@
+[
+    {
+        "folder": "/var/log",
+        "size_mb": 807.94
+    },
+    {
+        "folder": "/var/lib",
+        "size_mb": 258.15
+    },
+    {
+        "folder": "/var/cache",
+        "size_mb": 146.21
+    },
+    {
+        "folder": "/var/backups",
+        "size_mb": 1.49
+    },
+    {
+        "folder": "/var/mail",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/snap",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/opt",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/tmp",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/spool",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/local",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/crash",
+        "size_mb": 0.0
+    },
+    {
+        "folder": "/var/www",
+        "size_mb": 0.0
+    }
+]
