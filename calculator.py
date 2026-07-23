@@ -6,7 +6,7 @@ def subtract(a, b):
     return a - b
 
 
-def ermultiply(a, b):
+def multiply(a, b):
     return a * b
 
 
